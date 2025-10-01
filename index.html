@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- AOS CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <div class="header container">
+        <h1>PCREATE</h1>
+
+        <nav>
+          <ul id="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- -------------------------------------------HOME SECTION---------------------------------------------------------------- -->
+    <section id="home">
+      <div class="hero container">
+        <div class="hero-content">
+          <h1>Hi I'm Prince</h1>
+          <p>I Create <span id="typed"></span></p>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------SERVICES SECTION-------------------------------------------- -->
+    <section id="services" data-aos="fade-right">
+      <div class="container">
+        <div class="service-intro">
+          <h1>SERVICES</h1>
+          <p>
+            I provide creative and professional solutions to help your ideas
+            come alive.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <div
+            class="service-grid-content"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <i class="fas fa-code service-icon"></i>
+            <h2>Web Development</h2>
+            <p>
+              I create simple and responsive websites using HTML, CSS, and
+              JavaScript. From landing pages to small projects, I build with
+              clean code and a focus on learning modern web practices.
+            </p>
+          </div>
+
+          <div
+            class="service-grid-content"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <i class="fas fa-bolt service-icon"></i>
+            <h2>Interactive Features</h2>
+            <p>
+              I add interactivity to websites using JavaScript — like shopping
+              carts, navigation menus, animations, and dynamic page content.
+            </p>
+          </div>
+
+          <div
+            class="service-grid-content"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <i class="fas fa-mobile-alt service-icon"></i>
+            <h2>UI Styling & Layouts</h2>
+            <p>
+              I design clean and structured layouts with CSS, making websites
+              more user-friendly and visually appealing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------ABOUT SECTION-------------------------------------------------- -->
+    <section id="about">
+      <div class="about-flex container">
+        <div class="about-flex-item" data-aos="fade-right">
+          <h1>ABOUT ME</h1>
+          <p>
+            Hi, I’m Prince Victor Ohia Chinecheremu, a growing web developer
+            passionate about building simple and interactive websites using
+            HTML, CSS, and JavaScript. I enjoy learning by creating real
+            projects that solve problems.
+          </p>
+          <ul>
+            <li>Responsive Web Development</li>
+            <li>Interactive Feature With Javascript</li>
+            <li>UI Styling & Layouts with CSS</li>
+            <li>Practice Projects to keep Improving</li>
+          </ul>
+          <p>
+            My goal is to keep improving as a developer while creating projects
+            that make life easier and inspire others.
+          </p>
+        </div>
+
+        <div class="about-img">
+          <img
+            src="./images/about-img.svg"
+            alt="Coding illustration"
+            data-aos="fade-left"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------TESTIMONIAL SECTION---------------------------------------------------- -->
+    <section id="testimonials" class="container" data-aos="fade-right">
+      <div class="testimonials-intro">
+        <h1>WHAT PEOPLE SAY</h1>
+        <p>Here’s what people think about my work and collaboration.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonials-card" data-aos="fade-up" data-aos-delay="200">
+          <p>
+            "Prince is a dedicated learner who puts in the effort to build clean
+            and functional projects. Always improving!"
+          </p>
+
+          <div class="Portfolio">
+            <img src="./images/man5.jpg" alt="Profile Image" />
+            <div>
+              <h4>Mr. Ebuka Edward</h4>
+              <span>Mentor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-card" data-aos="fade-up" data-aos-delay="400">
+          <p>
+            "Working with Prince was great. He pays attention to detail and
+            makes sure the work is done right."
+          </p>
+
+          <div class="Portfolio">
+            <img src="./images/man4.jpg" alt="Profile Image" />
+            <div>
+              <h4>Ralph Temzzy</h4>
+              <span>Colleague</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-card" data-aos="fade-up" data-aos-delay="600">
+          <p>
+            "Prince is creative and quick to pick up new skills. I admire his
+            passion for web development."
+          </p>
+
+          <div class="Portfolio">
+            <img src="./images/female.jpg" alt="Profile Image" />
+            <div>
+              <h4>Immaculate .O.</h4>
+              <span>Friend</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------CONTACT SECTION-------------------------------------------------------------------------- -->
+    <section id="contact" data-aos="fade-right">
+      <div class="contact-intro container">
+        <h1>CONTACT ME</h1>
+        <p>
+          I’d love to hear from you. Fill out the form below or reach me
+          directly.
+        </p>
+
+        <form
+          action="https://api.web3forms.com/submit"
+          method="POST"
+          id="contactForm"
+        >
+          <input
+            type="hidden"
+            name="access_key"
+            value="4fafe7d8-489d-4c60-bae2-ba47395859fc"
+          />
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required
+          /><br />
+          <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            required
+          /><br />
+          <textarea
+            rows="5"
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea
+          ><br />
+          <button type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:youremail@gmail.com" class="email"
+              >ohiaprincevictor2020@gmail.com</a
+            >
+          </p>
+
+          <p id="p2">
+            <i class="fa-solid fa-phone"></i>
+            +234 913 0840 647
+          </p>
+        </div>
+      </div>
+
+      <!-- SUCCESS/ERROR MESSAGE FOR THE FORM -->
+      <div id="formMsg"></div>
+    </section>
+
+    <!-- -----------------------------------------------------FOOTER SECTION----------------------------------------------------- -->
+    <footer class="footer">
+      <div class="footer-flex container">
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+
+        <p class="copy">&copy; 2025 PCREATE. All Right Reserved.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" title="Go To Top">↑</button>
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
